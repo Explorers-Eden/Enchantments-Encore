@@ -114,6 +114,15 @@
                   "entity": "this",
                   "predicate": {
                     "effects": {
+                      "minecraft:freezing": {}
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "effects": {
                       "minecraft:glowing": {}
                     }
                   }

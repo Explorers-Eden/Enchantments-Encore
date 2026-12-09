@@ -2,6 +2,7 @@
   "values": [
     { "id": "enchantencore:anchor", "required": false },
     { "id": "enchantencore:aquatic_aura", "required": false },
+    { "id": "enchantencore:bane_of_aquatic_mobs", "required": false },
     { "id": "enchantencore:crab_claw", "required": false },
     { "id": "enchantencore:harpoon", "required": false },
     { "id": "enchantencore:lingering", "required": false },

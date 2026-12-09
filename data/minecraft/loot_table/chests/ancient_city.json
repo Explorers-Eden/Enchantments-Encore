@@ -277,6 +277,11 @@
         },
         {
           "type": "minecraft:item",
+          "name": "minecraft:chiseled_soulshale",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:echo_shard",
           "weight": 4,
           "modifier": [

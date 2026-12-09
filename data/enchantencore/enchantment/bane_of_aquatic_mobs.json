@@ -1,0 +1,80 @@
+{
+    "description": {
+        "translate": "enchantment.enchantencore.bane_of_aquatic_mobs",
+        "fallback": "Bane of Aquatic Mobs"
+    },
+    "exclusive_set": "#minecraft:exclusive_set/damage",
+    "supported_items": "#enchantencore:weapons",
+    "primary_items": "#minecraft:enchantable/melee_weapon",
+    "weight": 5,
+    "max_level": 5,
+    "min_cost": {
+        "base": 5,
+        "per_level_above_first": 8
+    },
+    "max_cost": {
+        "base": 25,
+        "per_level_above_first": 8
+    },
+    "anvil_cost": 2,
+    "slots": [
+        "mainhand"
+    ],
+    "effects": {
+        "minecraft:damage": [
+            {
+                "effect": {
+                    "type": "minecraft:add",
+                    "value": {
+                        "type": "minecraft:linear",
+                        "base": 2.5,
+                        "per_level_above_first": 2.5
+                    }
+                },
+                "requirements": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "#enchantencore:aquatic"
+                    }
+                }
+            }
+        ],
+        "minecraft:post_attack": [
+            {
+                "enchanted": "attacker",
+                "affected": "victim",
+                "effect": {
+                    "type": "minecraft:apply_mob_effect",
+                    "to_apply": "minecraft:slowness",
+                    "min_duration": 1.5,
+                    "max_duration": {
+                        "type": "minecraft:linear",
+                        "base": 1.5,
+                        "per_level_above_first": 0.5
+                    },
+                    "min_amplifier": 3,
+                    "max_amplifier": 3
+                },
+                "requirements": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "minecraft:entity_type": "#enchantencore:aquatic"
+                            }
+                        },
+                        {
+                            "type": "minecraft:damage_source_properties",
+                            "predicate": {
+                                "is_direct": true
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

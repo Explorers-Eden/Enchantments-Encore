@@ -1,5 +1,8 @@
-# Minecraft Version(s): 26.3
+# Minecraft Version(s): 26.4
 ## Changes:
+- Updated to Minecraft 26.4
+- New enchantment: Bane of Aquatic Mobs (more damage to aquatic mobs, including the Drowned)
+- Cleansing now also removes the new Freezing effect
+- Enchantments that work on hostile mobs now also recognize the Frostbite
 
 ## Fixes:
-- Seeker turning off the glow of every dropped item nearby, also items glowing for other reasons (now it only turns off the glow it gave)

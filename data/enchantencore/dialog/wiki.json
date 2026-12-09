@@ -100,6 +100,43 @@
     {
       "label": [
         {
+          "translate": "enchantment.enchantencore.bane_of_aquatic_mobs",
+          "fallback": "Bane of Aquatic Mobs"
+        },
+        " ",
+        {
+          "sprite": "minecraft:item/iron_axe",
+          "atlas": "minecraft:items"
+        },
+        {
+          "sprite": "minecraft:item/iron_sword",
+          "atlas": "minecraft:items"
+        },
+        {
+          "sprite": "minecraft:item/trident",
+          "atlas": "minecraft:items"
+        },
+        {
+          "sprite": "minecraft:item/mace",
+          "atlas": "minecraft:items"
+        },
+        {
+          "sprite": "minecraft:item/iron_spear",
+          "atlas": "minecraft:items"
+        }
+      ],
+      "tooltip": {
+        "translate": "wiki.enchantencore.bane_of_aquatic_mobs",
+        "fallback": "Inflicts more damage to aquatic mobs \n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Axes, Swords, Spears, Maces, Tridents\n\n• §lIncompatibilities§r: Bane of Bosses, Bane of Netherborn, Bane of Raiders, Bane of Endborn, Swift Slash, Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach\n\n• §lLoot Sources§r: Enchanting Table, Mob Equipment, Random Loot, Traded Equipment, Traded Books"
+      },
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://wiki.explorerseden.eu/enchantments_encore/enchantments/bane_of_aquatic_mobs"
+      }
+    },
+    {
+      "label": [
+        {
           "translate": "enchantment.enchantencore.bane_of_bosses",
           "fallback": "Bane of Bosses"
         },
@@ -127,7 +164,7 @@
       ],
       "tooltip": {
         "translate": "wiki.enchantencore.bane_of_bosses",
-        "fallback": "Inflicts more damage to boss mobs \n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Axes, Swords, Spears, Maces, Tridents\n\n• §lIncompatibilities§r: Bane of Netherborn, Bane of Raiders, Bane of Endborn, Swift Slash, Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach\n\n• §lLoot Sources§r: Enchanting Table, Mob Equipment, Random Loot, Traded Equipment, Traded Books"
+        "fallback": "Inflicts more damage to boss mobs \n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Axes, Swords, Spears, Maces, Tridents\n\n• §lIncompatibilities§r: Bane of Aquatic Mobs, Bane of Netherborn, Bane of Raiders, Bane of Endborn, Swift Slash, Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach\n\n• §lLoot Sources§r: Enchanting Table, Mob Equipment, Random Loot, Traded Equipment, Traded Books"
       },
       "action": {
         "type": "minecraft:open_url",
@@ -164,7 +201,7 @@
       ],
       "tooltip": {
         "translate": "wiki.enchantencore.bane_of_endborn",
-        "fallback": "Inflicts more damage to End mobs \n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Axes, Swords, Spears, Maces, Tridents\n\n• §lIncompatibilities§r: Bane of Bosses, Bane of Raiders, Bane of Netherborn, Swift Slash, Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach\n\n• §lLoot Sources§r: Enchanting Table, Mob Equipment, Random Loot, Traded Equipment, Traded Books"
+        "fallback": "Inflicts more damage to End mobs \n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Axes, Swords, Spears, Maces, Tridents\n\n• §lIncompatibilities§r: Bane of Aquatic Mobs, Bane of Bosses, Bane of Raiders, Bane of Netherborn, Swift Slash, Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach\n\n• §lLoot Sources§r: Enchanting Table, Mob Equipment, Random Loot, Traded Equipment, Traded Books"
       },
       "action": {
         "type": "minecraft:open_url",
@@ -201,7 +238,7 @@
       ],
       "tooltip": {
         "translate": "wiki.enchantencore.bane_of_netherborn",
-        "fallback": "Inflicts more damage to Nether mobs \n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Axes, Swords, Spears, Maces, Tridents\n\n• §lIncompatibilities§r: Bane of Bosses, Bane of Raiders, Bane of Endborn, Swift Slash, Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach\n\n• §lLoot Sources§r: Enchanting Table, Mob Equipment, Random Loot, Traded Equipment, Traded Books"
+        "fallback": "Inflicts more damage to Nether mobs \n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Axes, Swords, Spears, Maces, Tridents\n\n• §lIncompatibilities§r: Bane of Aquatic Mobs, Bane of Bosses, Bane of Raiders, Bane of Endborn, Swift Slash, Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach\n\n• §lLoot Sources§r: Enchanting Table, Mob Equipment, Random Loot, Traded Equipment, Traded Books"
       },
       "action": {
         "type": "minecraft:open_url",
@@ -238,7 +275,7 @@
       ],
       "tooltip": {
         "translate": "wiki.enchantencore.bane_of_raiders",
-        "fallback": "Inflicts more damage to raid mobs \n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Axes, Swords, Spears, Maces, Tridents\n\n• §lIncompatibilities§r: Bane of Netherborn, Bane of Bosses, Bane of Endborn, Swift Slash, Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach\n\n• §lLoot Sources§r: Enchanting Table, Mob Equipment, Random Loot, Traded Equipment, Traded Books"
+        "fallback": "Inflicts more damage to raid mobs \n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Axes, Swords, Spears, Maces, Tridents\n\n• §lIncompatibilities§r: Bane of Aquatic Mobs, Bane of Netherborn, Bane of Bosses, Bane of Endborn, Swift Slash, Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach\n\n• §lLoot Sources§r: Enchanting Table, Mob Equipment, Random Loot, Traded Equipment, Traded Books"
       },
       "action": {
         "type": "minecraft:open_url",
@@ -3325,7 +3362,7 @@
       ],
       "tooltip": {
         "translate": "wiki.enchantencore.swift_slash",
-        "fallback": "Increases attack speed\n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Melee Weapons\n\n• §lIncompatibilities§r: Bane of Netherborn, Bane of Raiders, Bane of Bosses, Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach, Heavy\n\n• §lLoot Sources§r: Random Loot, Traded Equipment, Traded Books"
+        "fallback": "Increases attack speed\n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Melee Weapons\n\n• §lIncompatibilities§r: Bane of Aquatic Mobs, Bane of Netherborn, Bane of Raiders, Bane of Bosses, Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach, Heavy\n\n• §lLoot Sources§r: Random Loot, Traded Equipment, Traded Books"
       },
       "action": {
         "type": "minecraft:open_url",

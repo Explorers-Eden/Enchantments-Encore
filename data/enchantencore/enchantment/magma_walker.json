@@ -62,7 +62,10 @@
               },
               {
                 "type": "minecraft:matching_fluids",
-                "fluids": "minecraft:lava"
+                "fluids": "minecraft:lava",
+                "state": {
+                  "source": "true"
+                }
               },
               {
                 "type": "minecraft:unobstructed"
