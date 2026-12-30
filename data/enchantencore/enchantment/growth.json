@@ -18,7 +18,8 @@
     "anvil_cost": 2,
     "slots": [
     "chest",
-    "body"
+    "body",
+    "saddle"
   ],
     "effects": {
       "minecraft:attributes": [

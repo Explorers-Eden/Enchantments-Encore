@@ -1,8 +1,5 @@
 # Minecraft Version(s): 26.4
 ## Changes:
-- Updated to Minecraft 26.4
-- New enchantment: Bane of Aquatic Mobs (more damage to aquatic mobs, including the Drowned)
-- Cleansing now also removes the new Freezing effect
-- Enchantments that work on hostile mobs now also recognize the Frostbite
+- Growth and Shrinkage now go on Saddles instead of Horse Armor and Nautilus Armor
 
 ## Fixes:

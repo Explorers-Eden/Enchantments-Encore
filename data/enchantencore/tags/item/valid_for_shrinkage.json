@@ -1,10 +1,9 @@
 {
   "values": [
-    "#enchantencore:all_horse_armor",
-    "#enchantencore:all_nautilus_armor",
     "#minecraft:chest_armor",
     "#minecraft:harnesses",
     "minecraft:elytra",
+    "minecraft:saddle",
     "minecraft:wolf_armor"
   ]
 }

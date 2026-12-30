@@ -1399,7 +1399,7 @@
       ],
       "tooltip": {
         "translate": "wiki.enchantencore.growth",
-        "fallback": "Increases wearers scale and step height\n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Chestplates, Elytras, Horse Armor, Wolf Armor\n\n• §lIncompatibilities§r: Shrinkage\n\n• §lLoot Sources§r: Random Loot, Traded Equipment, Traded Books"
+        "fallback": "Increases wearers scale and step height\n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Chestplates, Elytras, Saddles, Wolf Armor\n\n• §lIncompatibilities§r: Shrinkage\n\n• §lLoot Sources§r: Random Loot, Traded Equipment, Traded Books"
       },
       "action": {
         "type": "minecraft:open_url",
@@ -3114,7 +3114,7 @@
       ],
       "tooltip": {
         "translate": "wiki.enchantencore.shrinkage",
-        "fallback": "Decreases player scale and step height\n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Chestplates, Elytras, Horse Armor, Harnesses\n\n• §lIncompatibilities§r: Growth\n\n• §lLoot Sources§r: Random Loot, Traded Equipment, Traded Books"
+        "fallback": "Decreases player scale and step height\n\n• §lMax Level§r: V\n\n• §lApplicable to§r: Chestplates, Elytras, Harnesses, Saddles, Wolf Armor\n\n• §lIncompatibilities§r: Growth\n\n• §lLoot Sources§r: Random Loot, Traded Equipment, Traded Books"
       },
       "action": {
         "type": "minecraft:open_url",
